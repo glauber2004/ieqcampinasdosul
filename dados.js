@@ -13,6 +13,7 @@
      escrito "Adicionar foto". Isso é normal.
    ========================================================= */
 
+
 /* ---------- REDES SOCIAIS ---------- */
 const REDES = [
   { nome: "Facebook",  icone: "facebook",  texto: "Siga nossa página", url: "https://www.facebook.com/share/1CVGjoiYuP/" },
@@ -42,26 +43,41 @@ const LIDERANCAS = [
     grupo: "Pastoral",
     descricao: "Pastores responsáveis por conduzir e cuidar da igreja.",
     membros: [
-      { nome: "Nome do Pastor",   cargo: "Pastor Presidente", foto: "pastor.jpg",  descricao: "" },
-      { nome: "Nome da Pastora",  cargo: "Pastora",           foto: "pastora.jpg", descricao: "" }
+      { nome: "Amauri Oliveira e Vanilda Oliveira",   cargo: "Pastores Presidentes", foto: "pastor.jpg",  descricao: "" },
+      { nome: "Odair José Ribeiro",  cargo: "Pastor Auxiliar",           foto: "/ieqcampinasdosul/assets/liderancas/prauxiliar1.jpeg", descricao: "" },
+      { nome: "Pedro Davi Blass",  cargo: "Pastor Auxiliar",           foto: "/ieqcampinasdosul/assets/liderancas/prauxiliar2.jpeg", descricao: "" }
     ]
   },
   {
-    grupo: "Diaconia",
+    grupo: "Diaconato",
     descricao: "Servos que auxiliam nos cultos e no cuidado da casa de Deus.",
     membros: [
-      { nome: "Nome do Diácono", cargo: "Diácono", foto: "diacono1.jpg", descricao: "" },
-      { nome: "Nome do Diácono", cargo: "Diácono", foto: "diacono2.jpg", descricao: "" }
+      { nome: "Nelci Catarina Barbacovi", cargo: "Diaconisa Presidente", foto: "/ieqcampinasdosul/assets/liderancas/diaconato.jpeg", descricao: "" },
+     
     ]
   },
   {
     grupo: "Louvor",
     descricao: "Ministério de música e adoração.",
     membros: [
-      { nome: "Nome do Líder", cargo: "Líder de Louvor", foto: "louvor1.jpg", descricao: "" }
+      { nome: "Gilvan Barbieri e Thiery Barbieri", cargo: "Líderes de Louvor", foto: "/ieqcampinasdosul/assets/liderancas/louvor.jpeg", descricao: "" }
     ]
   },
   {
+    grupo: "Casais",
+    descricao: "Círculo de oração e ação dos casais.",
+    membros: [
+      { nome: "Odair José Ribeiro e Ariela Barbacovi Ribeiro", cargo: "Líderes dos Casais", foto: "/ieqcampinasdosul/assets/liderancas/casais.jpeg", descricao: "" }
+    ]
+  },
+  {
+    grupo: "Mulheres",
+    descricao: "Círculo de oração e ação das mulheres.",
+    membros: [
+      { nome: "Fluma Rodrigues", cargo: "Líder das Mulheres", foto: "/ieqcampinasdosul/assets/liderancas/mulheres.jpeg", descricao: "" }
+    ]
+  },
+   {
     grupo: "Jovens",
     descricao: "Departamento de jovens da igreja.",
     membros: [
@@ -69,17 +85,12 @@ const LIDERANCAS = [
     ]
   },
   {
-    grupo: "Mulheres",
-    descricao: "Círculo de oração e ação das mulheres.",
-    membros: [
-      { nome: "Nome da Líder", cargo: "Líder do Departamento", foto: "mulheres1.jpg", descricao: "" }
-    ]
-  },
-  {
     grupo: "Crianças",
     descricao: "Ministério infantil.",
     membros: [
-      { nome: "Nome da Líder", cargo: "Líder Infantil", foto: "criancas1.jpg", descricao: "" }
+      { nome: "Thiery Barbieri", cargo: "Líder Sementinhas de Jesus", foto: "/ieqcampinasdosul/assets/liderancas/crianças1.jpeg", descricao: "Crianças 3 - 5 anos" },
+      { nome: "Priscila Barbacovi", cargo: "Líder Cordeirinhos de Cristo", foto: "/ieqcampinasdosul/assets/liderancas/crianças2.jpeg", descricao: "Crianças 6 - 8 anos" },
+      { nome: "Ana Blaas", cargo: "Líder Juniores", foto: "/ieqcampinasdosul/assets/liderancas/crianças3.jpeg", descricao: "Crianças 9 - 12 anos" }
     ]
   }
 ];
