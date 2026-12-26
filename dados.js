@@ -88,9 +88,9 @@ const LIDERANCAS = [
     grupo: "Crianças",
     descricao: "Ministério infantil.",
     membros: [
-      { nome: "Thiery Barbieri", cargo: "Líder Sementinhas de Jesus", foto: "/ieqcampinasdosul/assets/liderancas/crianças1.jpeg", descricao: "Crianças 3 - 5 anos" },
-      { nome: "Priscila Barbacovi", cargo: "Líder Cordeirinhos de Cristo", foto: "/ieqcampinasdosul/assets/liderancas/crianças2.jpeg", descricao: "Crianças 6 - 8 anos" },
-      { nome: "Ana Blaas", cargo: "Líder Juniores", foto: "/ieqcampinasdosul/assets/liderancas/crianças3.jpeg", descricao: "Crianças 9 - 12 anos" }
+      { nome: "Thiery Barbieri", cargo: "Líder Sementinhas de Jesus", foto: "/ieqcampinasdosul/assets/liderancas/crianças1.jpeg", descricao: "Crianças 1 - 5 anos" },
+      { nome: "Priscila Barbacovi", cargo: "Líder Cordeirinhos de Cristo", foto: "/ieqcampinasdosul/assets/liderancas/crianças2.jpeg", descricao: "Crianças 5 - 10 anos" },
+      { nome: "Ana Blaas", cargo: "Líder Juniores", foto: "/ieqcampinasdosul/assets/liderancas/crianças3.jpeg", descricao: "Crianças 10 - 14 anos" }
     ]
   }
 ];
