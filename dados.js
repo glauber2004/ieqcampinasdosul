@@ -26,11 +26,11 @@ const REDES = [
    Pasta das fotos: assets/historia/
    Adicione quantos slides quiser. */
 const HISTORIA = {
-  texto: "Escreva aqui um resumo da história da igreja: quando começou, quem fundou, marcos importantes.",
+  texto: "Ainda precisamos ajustar alguns detalhes da história da igreja. Por enquanto, deixaremos apenas como esta atualmente.",
   slides: [
-    { foto: "historia1.jpg", titulo: "Os primeiros passos", texto: "Descreva este momento da história da igreja." },
-    { foto: "historia2.jpg", titulo: "Crescendo na fé",     texto: "Descreva este momento da história da igreja." },
-    { foto: "historia3.jpg", titulo: "Nossa igreja hoje",   texto: "Descreva este momento da história da igreja." }
+    //{ foto: "historia1.jpg", titulo: "Os primeiros passos", texto: "Descreva este momento da história da igreja." },
+    //{ foto: "historia2.jpg", titulo: "Crescendo na fé",     texto: "Descreva este momento da história da igreja." },
+    { foto: "/ieqcampinasdosul/assets/historia/igrejaatual.jpeg", titulo: "Nossa igreja hoje",   texto: "Reforma da frente da Igreja, construção da rampa de acesso" }
   ]
 };
 
@@ -43,7 +43,8 @@ const LIDERANCAS = [
     grupo: "Pastoral",
     descricao: "Pastores responsáveis por conduzir e cuidar da igreja.",
     membros: [
-      { nome: "Amauri Oliveira e Vanilda Oliveira",   cargo: "Pastores Presidentes", foto: "pastor.jpg",  descricao: "" },
+      { nome: "Amauri Oliveira",   cargo: "Pastor Titular", foto: "/ieqcampinasdosul/assets/liderancas/prtitular.png",   descricao: "" },
+      { nome: "Vanilda Oliveira",   cargo: "Pastora Auxiliar", foto: "/ieqcampinasdosul/assets/liderancas/praauxiliar.jpeg",   descricao: "" },
       { nome: "Odair José Ribeiro",  cargo: "Pastor Auxiliar",           foto: "/ieqcampinasdosul/assets/liderancas/prauxiliar1.jpeg", descricao: "" },
       { nome: "Pedro Davi Blass",  cargo: "Pastor Auxiliar",           foto: "/ieqcampinasdosul/assets/liderancas/prauxiliar2.jpeg", descricao: "" }
     ]
